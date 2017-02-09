@@ -1,0 +1,3 @@
+Welcome to the BI wiki!
+
+[BI Application Types]
