@@ -8,8 +8,12 @@
 
 [Slowly Changing Dimensions](./Slowly-Changing-Dimensions)
 
+### Data Models
+
 [Conceptual Data Model](./Conceptual-Data-Model)
 
 [Logical Data Model](./Logical-Data-Model)
 
 [Physical Data Model](./Physical-Data-Model)
+
+[Data Model Comparison](./Data-Model-Comparison)
