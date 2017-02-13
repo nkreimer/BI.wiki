@@ -17,6 +17,8 @@ The steps for designing the logical data model are as follows:
 
 The figure below is an example of a logical data model. 
 
+![Physical Data Model Image](https://github.com/nkreimer/BI/blob/master/img/physical-data-model.jpg)
+
 Comparing the logical data model shown above with the conceptual data model diagram, we see the main differences between the two: 
 -In a logical data model, primary keys are present, whereas in a conceptual data model, no primary key is present. 
 -In a logical data model, all attributes are specified within an entity. No attributes are specified in a conceptual data model. 
