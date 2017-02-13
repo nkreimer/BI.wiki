@@ -2,6 +2,10 @@
 
 [Data Warehouse Definition] (./Data-Warehouse-Definition)
 
+## Data Warehouse Concepts
+
 [Fact Types and Fact Table Types](./Fact-Types-and-Fact-Table-Types)
 
 [Slowly Changing Dimensions](./Slowly-Changing-Dimensions)
+
+[Conceptual Data Model](./Conceptual-Data-Model)
