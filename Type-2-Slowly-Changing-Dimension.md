@@ -13,15 +13,15 @@ After Christina moved from Illinois to California, we add the new information as
 | 1001 | Christina | Illinois | 
 | 1005 | Christina | California |
 
-Advantages: 
+**Advantages**: 
 - This allows us to accurately keep all historical information. 
 
-Disadvantages: 
+**Disadvantages**: 
 - This will cause the size of the table to grow fast. In cases where the number of rows for the table is very high to start with, storage and performance can become a concern. 
 - This necessarily complicates the ETL process. 
 
-Usage: 
+**Usage**: 
 About 50% of the time. 
 
-When to use Type 2: 
+**When to use Type 2**: 
 Type 2 slowly changing dimension should be used when it is necessary for the data warehouse to track historical changes. 
