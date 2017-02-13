@@ -21,7 +21,9 @@ After Christina moved from Illinois to California, we add the new information as
 - This necessarily complicates the ETL process. 
 
 **Usage**: 
+
 About 50% of the time. 
 
 **When to use Type 2**: 
+
 Type 2 slowly changing dimension should be used when it is necessary for the data warehouse to track historical changes. 
