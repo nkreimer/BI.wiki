@@ -9,3 +9,7 @@
 [Slowly Changing Dimensions](./Slowly-Changing-Dimensions)
 
 [Conceptual Data Model](./Conceptual-Data-Model)
+
+[Logical Data Model](./Logical-Data-Model)
+
+[Physical Data Model](./Physical-Data-Model)
