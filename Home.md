@@ -4,7 +4,17 @@
 
 ## Data Warehouse Concepts
 
+### Fact
+
 [Fact Types and Fact Table Types](./Fact-Types-and-Fact-Table-Types)
+
+[Factless Fact Table](./Factless-Fact-Table)
+
+[Junk Dimension](./Junk-Dimension)
+
+[Conformed Dimension](./Conformed-Dimension)
+
+### Dimensions
 
 [Slowly Changing Dimensions](./Slowly-Changing-Dimensions)
 
