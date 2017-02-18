@@ -30,4 +30,17 @@ The content of the junk dimension table would look like the following:
 |---------|----------|------------|------------|
 |1|1|Y|Y|
 |2|2|Y|Y|
+|3|3|Y|Y|
+|4|1|Y|N|
+|5|2|Y|N|
+|6|3|Y|N|
+|7|1|N|Y|
+|8|2|N|Y|
+|9|3|N|Y|
+|10|1|N|N|
+|11|2|N|N|
+|12|3|N|N|
 
+In this case, we have 3 possible values for the TXN_CODE field, 2 possible values for the COUPON_IND field, and 2 possible values for the PREPAY_IND field. This results in a total of 3 x 2 x 2 = 12 rows for the junk dimension table. 
+
+By using a junk dimension to replace the 3 indicator fields, we have decreased the number of dimensions by 2 and also decreased the number of fields in the fact table by 2. This will result in a data warehousing environment that offer better performance as well as being easier to manage. 
