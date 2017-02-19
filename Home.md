@@ -1,3 +1,5 @@
+Master Data Management(./Master-Data-Management)
+
 ## Business Intelligence
 
 [Business Intelligence](./Business-Intelligence)
