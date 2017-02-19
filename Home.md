@@ -1,10 +1,17 @@
-[BI Application Types](./BI-Application-Types)
-
-[Data Warehouse Definition] (./Data-Warehouse-Definition)
+## Business Intelligence
 
 [Business Intelligence](./Business-Intelligence)
 
+[BI Application Types](./BI-Application-Types)
+
+[BI Uses](./BI-Uses)
+
+
+
+
 ## Data Warehouse Concepts
+
+[Data Warehouse Definition] (./Data-Warehouse-Definition)
 
 ### Fact
 
