@@ -2,6 +2,8 @@
 
 [Data Warehouse Definition] (./Data-Warehouse-Definition)
 
+[Business Intelligence](./Business-Intelligence)
+
 ## Data Warehouse Concepts
 
 ### Fact
