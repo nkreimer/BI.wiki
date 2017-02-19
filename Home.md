@@ -1,4 +1,4 @@
-Master Data Management(./Master-Data-Management)
+[Master Data Management](./Master-Data-Management)
 
 ## Business Intelligence
 
