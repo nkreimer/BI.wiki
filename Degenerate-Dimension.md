@@ -3,7 +3,7 @@
 * Stored in Fact Table
 * Dimension Key
 * Not a Fact or an Attribute
-* Has no related dimension
+* Has no related dimension, is a key without a related dimension
 
 | FK_OrderDate | FK_Product | DD_OrderID | Quantity | Amount |
 |---           |---         |---         |---       |---     |
