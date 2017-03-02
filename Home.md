@@ -29,6 +29,8 @@
 
 [Conformed Dimension](./Conformed-Dimension)
 
+[Degenerate Dimension](./Degenerate-Dimension)
+
 ### Data Models
 
 [Conceptual Data Model](./Conceptual-Data-Model)
