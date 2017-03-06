@@ -31,6 +31,8 @@
 
 [Degenerate Dimension](./Degenerate-Dimension)
 
+[Mini Dimension](./Mini-Dimension)
+
 ### Data Models
 
 [Conceptual Data Model](./Conceptual-Data-Model)
