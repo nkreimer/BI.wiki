@@ -9,3 +9,7 @@ Mini dimension is related to primary dimension through fact.
 The Status and Income attribute in the dimension are causing the dimension to grow rapidly. Those attributes should be pulled into a mini dimension.
 
 ![Dimension](https://github.com/nkreimer/BI/blob/master/img/mini-dimension2.jpg)
+
+Dimensions will then be related through the Fact table.
+
+![Dimension](https://github.com/nkreimer/BI/blob/master/img/mini-dimension3.jpg)
