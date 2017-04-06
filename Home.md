@@ -13,9 +13,9 @@
 
 ## Data Warehouse Concepts
 
-[Data Warehouse Definition] (./Data-Warehouse-Definition)
+[Data Warehouse Definition](./Data-Warehouse-Definition)
 
-[Dimensional Modeling] (./Dimensional Modeling)
+[Dimensional Modeling](./Dimensional Modeling)
 
 ### Fact
 
