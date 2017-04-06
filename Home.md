@@ -15,6 +15,8 @@
 
 [Data Warehouse Definition] (./Data-Warehouse-Definition)
 
+[Dimensional Modeling] (./Dimensional Modeling)
+
 ### Fact
 
 [Fact Types and Fact Table Types](./Fact-Types-and-Fact-Table-Types)
