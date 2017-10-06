@@ -35,6 +35,8 @@
 
 [Mini Dimension](./Mini-Dimension)
 
+[Outrigger Dimension](./Outrigger-Dimension)
+
 ### Data Models
 
 [Conceptual Data Model](./Conceptual-Data-Model)
