@@ -5,3 +5,5 @@ Outriggers are most frequently used when one standard dimension table is referen
 Outrigger dimensions are permissible, but should be used sparingly. In most cases, the correlations between dimensions should be demoted to a fact table, where both dimensions are represented as separate foreign keys.
 
 Like many things in life, outriggers are acceptable in moderation, but they should be viewed as the exception rather than the rule. If outriggers are rampant in your dimensional model, it’s time to return to the drawing board given the potentially negative impact on ease-of-use and query performance.
+
+In most cases, the correlations between dimensions should be demoted to a fact table, where both dimensions are represented as separate foreign keys.
